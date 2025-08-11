@@ -1,0 +1,13 @@
+.fonts{
+    font-family: "Edu NSW ACT Hand Pre", cursive;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+  }
+  .deck-stack > * {
+    transition: transform 300ms cubic-bezier(.2,.9,.3,1);
+  }
+
+  .fade {
+    transition: opacity 0.8s ease-in-out;
+  }
